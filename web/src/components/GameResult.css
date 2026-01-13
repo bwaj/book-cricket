@@ -1,0 +1,131 @@
+.game-result {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 48px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  max-width: 700px;
+  width: 100%;
+}
+
+.result-header {
+  padding: 32px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.result-header.tie {
+  background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+}
+
+.result-header.india-won {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+}
+
+.result-header.australia-won {
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+}
+
+.result-header h2 {
+  margin: 0 0 16px 0;
+  font-size: 48px;
+  color: #ffffff;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+  animation: celebrate 1s ease-out;
+}
+
+@keyframes celebrate {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.result-margin {
+  margin: 0;
+  font-size: 24px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.final-scores {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.innings-summary {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.team-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.team-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.innings-summary .score {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.innings-summary .details {
+  font-size: 14px;
+  color: #bdc3c7;
+}
+
+.vs {
+  font-size: 24px;
+  font-weight: bold;
+  color: #bdc3c7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .game-result {
+    padding: 32px 24px;
+  }
+
+  .result-header h2 {
+    font-size: 36px;
+  }
+
+  .result-margin {
+    font-size: 18px;
+  }
+
+  .final-scores {
+    flex-direction: column;
+  }
+
+  .vs {
+    transform: rotate(90deg);
+  }
+
+  .innings-summary .score {
+    font-size: 36px;
+  }
+}
