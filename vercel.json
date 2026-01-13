@@ -1,0 +1,5 @@
+{
+  "buildCommand": "npm run build && cd web && npm run build",
+  "outputDirectory": "web/dist",
+  "installCommand": "npm install && cd web && npm install"
+}

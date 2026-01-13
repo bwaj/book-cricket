@@ -20,7 +20,7 @@
   "keywords": ["book-cricket", "cricket", "game"],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^25.0.7",
