@@ -79,8 +79,8 @@ export function isInningsComplete(
   batsmenPerTeam: number,
   targetRuns?: number
 ): boolean {
-  // All batsmen out
-  if (innings.wickets >= batsmenPerTeam) {
+  // Innings ends when 10 wickets fall (need 2 batsmen to continue)
+  if (innings.wickets >= batsmenPerTeam - 1) {
     return true;
   }
 
